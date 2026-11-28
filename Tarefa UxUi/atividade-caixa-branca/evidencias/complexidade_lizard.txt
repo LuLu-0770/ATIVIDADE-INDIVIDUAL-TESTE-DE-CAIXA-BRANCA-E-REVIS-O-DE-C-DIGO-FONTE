@@ -1,0 +1,17 @@
+# lizard 1.26.1 - CCN (convencao lizard: cada case/if/for/&&/||/catch/?: soma 1)
+## original/
+------------------------------------------------
+      18      4     70      3      18 ProcessadorPedidos::calcularAcrescimo@6-23@original/ProcessadorPedidos.java
+      20      7    118      4      21 ProcessadorPedidos::processar@25-45@original/ProcessadorPedidos.java
+       3      1      8      0       3 ProcessadorPedidos::getUltimoTotal@47-49@original/ProcessadorPedidos.java
+1 file analyzed.
+
+## revisado/
+------------------------------------------------
+      19      5    112      3      19 ProcessadorPedidos::calcularAcrescimo@54-72@revisado/ProcessadorPedidos.java
+      19      6    153      4      19 ProcessadorPedidos::processar@85-103@revisado/ProcessadorPedidos.java
+       3      1      8      0       3 ProcessadorPedidos::getUltimoTotal@106-108@revisado/ProcessadorPedidos.java
+       8      2     49      1       8 ProcessadorPedidos::somarPrecos@110-117@revisado/ProcessadorPedidos.java
+       5      4     43      2       5 ProcessadorPedidos::validarValor@119-123@revisado/ProcessadorPedidos.java
+       6      2     36      1       6 ProcessadorPedidos::normalizar@125-130@revisado/ProcessadorPedidos.java
+1 file analyzed.

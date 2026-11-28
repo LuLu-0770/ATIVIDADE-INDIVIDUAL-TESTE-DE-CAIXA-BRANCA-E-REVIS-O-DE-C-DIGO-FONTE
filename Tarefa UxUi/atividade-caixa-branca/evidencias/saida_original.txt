@@ -1,0 +1,26 @@
+CT-01  calcAcr CA-C1    esperado=[val=0.0000] observado=[val=0.0000] -> PASSOU
+CT-02  calcAcr CA-C3    esperado=[val=16.0000] observado=[val=16.0000] -> PASSOU
+CT-03  calcAcr CA-C4    esperado=[val=6.0000] observado=[val=6.0000] -> PASSOU
+CT-04  calcAcr CA-C3    esperado=[val=8.0000] observado=[val=8.0000] -> PASSOU
+CT-05  calcAcr CA-C2    esperado=[EXC:IllegalArgumentException] observado=[val=0.0000] -> FALHOU
+CT-06  calcAcr CA-C4    esperado=[EXC:IllegalArgumentException] observado=[val=3.0000] -> FALHOU
+CT-07  calcAcr excecao no no 2 esperado=[EXC:IllegalArgumentException] observado=[EXC:NullPointerException] -> FALHOU
+CT-08  calcAcr CA-C2 (legado) esperado=[val=3.0000] observado=[val=0.0000] -> FALHOU
+CT-09  calcAcr CA-C3    esperado=[EXC:IllegalArgumentException] observado=[val=-8.0000] -> FALHOU
+CT-10  processar CP-1     esperado=[ret=true;ultimo=135.0000] observado=[ret=true;ultimo=135.0000] -> PASSOU
+CT-11  processar CP-2     esperado=[ret=false;ultimo=0.0000] observado=[ret=true;ultimo=0.0000] -> FALHOU
+CT-12  processar CP-3     esperado=[EXC:IllegalArgumentException;ultimo=0.0000] observado=[ret=true;ultimo=0.0000] -> FALHOU
+CT-13  processar CP-4     esperado=[ret=true;ultimo=54.0000] observado=[ret=true;ultimo=54.0000] -> PASSOU
+CT-14  processar CP-5     esperado=[ret=true;ultimo=154.5000] observado=[ret=true;ultimo=154.5000] -> PASSOU
+CT-15  processar CP-6     esperado=[EXC:IllegalArgumentException;ultimo=0.0000] observado=[ret=false;ultimo=0.0000] -> FALHOU
+CT-16  processar CP-7     esperado=[EXC:IllegalArgumentException;ultimo=0.0000] observado=[ret=false;ultimo=0.0000] -> FALHOU
+CT-17  processar CP-8     esperado=[ret=false;ultimo=0.0000] observado=[ret=false;ultimo=0.0000] -> PASSOU
+CT-18  processar CP-4     esperado=[ret=true;ultimo=100.0000] observado=[ret=true;ultimo=100.0000] -> PASSOU
+CT-19  processar CP-1     esperado=[ret=true;ultimo=90.9000] observado=[ret=true;ultimo=90.9000] -> PASSOU
+CT-20  processar CP-5     esperado=[ret=true;ultimo=0.3] observado=[ret=true;ultimo=0.30000000000000004] -> FALHOU
+CT-21  processar CP-1 e CP-6 esperado=[EXC:IllegalArgumentException;ultimo=135.0000] observado=[ret=true;ultimo=135.0000] -> FALHOU
+CT-22  processar derivado e CP-8 esperado=[ret=false;ultimo=10.0000] observado=[ret=true;ultimo=10.0000] -> FALHOU
+CT-23  processar CP-3     esperado=[EXC:IllegalArgumentException;ultimo=0.0000] observado=[ret=true;ultimo=0.0000] -> FALHOU
+CT-24  processar derivado esperado=[EXC:IllegalArgumentException;ultimo=0.0000] observado=[ret=true;ultimo=Infinity] -> FALHOU
+
+TOTAL=24  PASSOU=10  FALHOU=14

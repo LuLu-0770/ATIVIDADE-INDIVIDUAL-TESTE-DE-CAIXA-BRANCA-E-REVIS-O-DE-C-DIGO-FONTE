@@ -1,0 +1,24 @@
+CT-01|calcAcr|CA-C1|("PIX", 100.0, 1)|instancia nova (ultimoTotal=0)|val=0.0000|val=0.0000|PASSOU
+CT-02|calcAcr|CA-C3|("CREDITO", 200.0, 3)|instancia nova (ultimoTotal=0)|val=16.0000|val=16.0000|PASSOU
+CT-03|calcAcr|CA-C4|("CREDITO", 200.0, 1)|instancia nova (ultimoTotal=0)|val=6.0000|val=6.0000|PASSOU
+CT-04|calcAcr|CA-C3|("CREDITO", 100.0, 2) limite parcelas>1|instancia nova (ultimoTotal=0)|val=8.0000|val=8.0000|PASSOU
+CT-05|calcAcr|CA-C2|("DEBITO", 100.0, 1) forma desconhecida|instancia nova (ultimoTotal=0)|EXC:IllegalArgumentException|EXC:IllegalArgumentException|PASSOU
+CT-06|calcAcr|CA-C4|("CREDITO", 100.0, 0) parcelas invalidas|instancia nova (ultimoTotal=0)|EXC:IllegalArgumentException|EXC:IllegalArgumentException|PASSOU
+CT-07|calcAcr|excecao no no 2|(null, 100.0, 1)|instancia nova (ultimoTotal=0)|EXC:IllegalArgumentException|EXC:IllegalArgumentException|PASSOU
+CT-08|calcAcr|CA-C2 (legado)|("credito", 100.0, 1) minusculas|instancia nova (ultimoTotal=0)|val=3.0000|val=3.0000|PASSOU
+CT-09|calcAcr|CA-C3|("CREDITO", -100.0, 2) subtotal negativo|instancia nova (ultimoTotal=0)|EXC:IllegalArgumentException|EXC:IllegalArgumentException|PASSOU
+CT-10|processar|CP-1|({150}, "PIX", vip=true, 1)|instancia nova (ultimoTotal=0)|ret=true;ultimo=135.0000|ret=true;ultimo=135.0000|PASSOU
+CT-11|processar|CP-2|({}, "PIX", vip=false, 1) pedido vazio|instancia nova (ultimoTotal=0)|ret=false;ultimo=0.0000|ret=false;ultimo=0.0000|PASSOU
+CT-12|processar|CP-3|({-10}, "PIX", vip=false, 1) preco negativo|instancia nova (ultimoTotal=0)|EXC:IllegalArgumentException;ultimo=0.0000|EXC:IllegalArgumentException;ultimo=0.0000|PASSOU
+CT-13|processar|CP-4|({50}, "CREDITO", vip=true, 3) VIP abaixo do limite|instancia nova (ultimoTotal=0)|ret=true;ultimo=54.0000|ret=true;ultimo=54.0000|PASSOU
+CT-14|processar|CP-5|({80,70}, "CREDITO", vip=false, 1) 2 iteracoes|instancia nova (ultimoTotal=0)|ret=true;ultimo=154.5000|ret=true;ultimo=154.5000|PASSOU
+CT-15|processar|CP-6|({50}, null, vip=false, 1) pagamento nulo|instancia nova (ultimoTotal=0)|EXC:IllegalArgumentException;ultimo=0.0000|EXC:IllegalArgumentException;ultimo=0.0000|PASSOU
+CT-16|processar|CP-7|(null, "PIX", vip=false, 1) precos nulo|instancia nova (ultimoTotal=0)|EXC:IllegalArgumentException;ultimo=0.0000|EXC:IllegalArgumentException;ultimo=0.0000|PASSOU
+CT-17|processar|CP-8|({10}, ...) com test double acrescimo=-50|subclasse AcrescimoFixo(-50)|ret=false;ultimo=0.0000|ret=false;ultimo=0.0000|PASSOU
+CT-18|processar|CP-4|({100}, "PIX", vip=true, 1) limite VIP (=100)|instancia nova (ultimoTotal=0)|ret=true;ultimo=100.0000|ret=true;ultimo=100.0000|PASSOU
+CT-19|processar|CP-1|({101}, "PIX", vip=true, 1) logo acima do limite|instancia nova (ultimoTotal=0)|ret=true;ultimo=90.9000|ret=true;ultimo=90.9000|PASSOU
+CT-20|processar|CP-5|({0.1,0.2}, "PIX", vip=false, 1) precisao (exato)|instancia nova (ultimoTotal=0)|ret=true;ultimo=0.3|ret=true;ultimo=0.3|PASSOU
+CT-21|processar|CP-1 e CP-6|1o {150},PIX,vip; 2o {50},null,false,1|1o pedido aprovado (135,00)|EXC:IllegalArgumentException;ultimo=135.0000|EXC:IllegalArgumentException;ultimo=135.0000|PASSOU
+CT-22|processar|derivado e CP-8|1o {10} acrescimo 0; 2o {10} acrescimo -50 (stub)|1o pedido aprovado (10,00)|ret=false;ultimo=10.0000|ret=false;ultimo=10.0000|PASSOU
+CT-23|processar|CP-3|({NaN}, "PIX", vip=false, 1)|instancia nova (ultimoTotal=0)|EXC:IllegalArgumentException;ultimo=0.0000|EXC:IllegalArgumentException;ultimo=0.0000|PASSOU
+CT-24|processar|derivado|({+Infinity}, "PIX", vip=false, 1)|instancia nova (ultimoTotal=0)|EXC:IllegalArgumentException;ultimo=0.0000|EXC:IllegalArgumentException;ultimo=0.0000|PASSOU

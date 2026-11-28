@@ -1,0 +1,8 @@
+
+== calcularAcrescimo ==  N=9  E=11  P=1  V(G)=E-N+2P=4
+caminhos: 4  rank da matriz caminho x aresta = 4
+arestas nao cobertas: []
+
+== processar ==  N=14  E=20  P=1  V(G)=E-N+2P=8
+caminhos: 8  rank da matriz caminho x aresta = 8
+arestas nao cobertas: []
